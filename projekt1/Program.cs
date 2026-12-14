@@ -28,10 +28,14 @@
                     Console.WriteLine("Sikeres input. Adatok elmentve.");
                     break;
                 }
-                //    //lehelyezhető aknák:
-                //    double maxAknak = Convert.ToDouble(oszlopMeret * sorMeret * 0.1);
-                //    Math.Floor(maxAknak);
-                //Console.WriteLine(maxAknak);
+                //lehelyezhető aknák:
+                //AI használva: az intervallum bekérésének megvalósítása
+                double osszesAkna = Convert.ToDouble(oszlopMeret * sorMeret * 0.1);
+                byte minimumAknak = 1;
+                byte maximumAknak = Convert.ToByte(Math.Max(1, osszesAkna / 10));
+                Console.Write($"Megengedett aknák: 1-{maximumAknak}. Válassz egy mennyiséget: ");
+                byte aknakSzama = Convert.ToByte(Console.ReadLine());
+
             }
 
         }
